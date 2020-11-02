@@ -4,6 +4,7 @@ Welcome to the tbw-accounting-system wiki!
 1. Google Driveの中のDB用SpreadsheetとGoogle Apps ScriptのProjectを複製する。
 2. Projectのスクリプト・プロパティを設定する。
 ![プロジェクトのプロパティ設定画面への行き方](https://www.u.tsukuba.ac.jp/~s1811411/tas-intro/b.png)
+![プロジェクトのプロパティ設定画面](https://www.u.tsukuba.ac.jp/~s1811411/tas-intro/a.png)
 ### 設定するプロパティ
 ![プロパティ情報](https://www.u.tsukuba.ac.jp/~s1811411/tas-intro/c.png)
 
